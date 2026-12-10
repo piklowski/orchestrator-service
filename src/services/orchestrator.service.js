@@ -1,3 +1,6 @@
+//Es el coordinador de todo.
+
+//Establece las rutas de otros servicios a los que debe conectarse.
 const ACQUISITION_URL =
     process.env.ACQUISITION_URL || "http://acquisition-service:3001";
 const PREDICTION_URL =
